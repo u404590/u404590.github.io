@@ -19,6 +19,10 @@ excerpt: 這是一篇開站示範文，展示嵌入 YouTube 影片、時間軸�
 {% youtube 影片ID %}
 ```
 
+實際效果：
+
+{% youtube dQw4w9WgXcQ %}
+
 或是直接到 YouTube 影片下方點「分享 → 嵌入」，把整段 `<iframe>...</iframe>` 貼進文章裡也能正常顯示。
 
 ## 2. 用色塊框區分「原片摘要」與「你的觀點」
