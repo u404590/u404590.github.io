@@ -35,6 +35,8 @@ jobs:
 
       - name: Build Hexo site
         run: npm run build
+        env:
+          TZ: Asia/Taipei
 
       - name: Setup Pages
         uses: actions/configure-pages@v5

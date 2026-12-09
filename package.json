@@ -3,9 +3,9 @@
   "version": "1.0.0",
   "private": true,
   "scripts": {
-    "build": "hexo generate",
+    "build": "hexo generate --config _config.yml,_config.site.yml",
     "clean": "hexo clean",
-    "server": "hexo server"
+    "server": "hexo server --config _config.yml,_config.site.yml"
   },
   "hexo": {
     "version": "7.3.0"

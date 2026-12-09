@@ -85,7 +85,7 @@ content:
   - name: site_config
     label: 網站基本設定
     type: file
-    path: _config.yml
+    path: _config.site.yml
     fields:
       - name: title
         label: 網站名稱
