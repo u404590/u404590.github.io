@@ -1,0 +1,65 @@
+# ============================================================
+# Fluid 主題外觀設定（與 PowerMan 電力工程筆記同款風格）
+# Fluid 會自動與主題預設設定合併，以下僅列出常用客製化項目
+# ============================================================
+
+# 深色模式（右上角「關燈」按鈕）
+dark_mode:
+  enable: true
+  default: auto
+
+# 站內搜尋
+search:
+  enable: true
+  path: /local-search.xml
+
+# 導覽列
+navbar:
+  blog_title: 我的筆記站
+  ground_glass:
+    enable: true
+    px: 3
+    alpha: 0.7
+  menu:
+    - { key: home, name: 首頁, link: /, icon: "iconfont icon-home-fill" }
+    - { key: archive, name: 歸檔, link: /archives/, icon: "iconfont icon-archive-fill" }
+    - { key: category, name: 分類, link: /categories/, icon: "iconfont icon-category-fill" }
+    - { key: tag, name: 標籤, link: /tags/, icon: "iconfont icon-tags-fill" }
+    - { key: tools, name: 互動工具, link: /tools/, icon: "iconfont icon-books" }
+    - { key: about, name: 關於, link: /about/, icon: "iconfont icon-user-fill" }
+
+# 首頁打字機動態標語
+index:
+  slogan:
+    enable: true
+    text: "看完一支好影片，留下值得反覆回看的觀點與筆記。"
+  auto_excerpt:
+    enable: true
+  post_meta:
+    date: true
+    category: true
+    tag: true
+
+# 文章頁設定
+post:
+  toc:
+    enable: true
+    placement: right
+  image_zoom:
+    enable: true
+  mermaid:
+    enable: true
+  math:
+    enable: true
+    specific: false
+    engine: mathjax
+  copyright:
+    enable: false
+  # 之後想開留言區，可到 https://giscus.app 取得參數並把 enable 改成 true
+  comments:
+    enable: false
+    type: giscus
+
+# 頁尾
+footer:
+  content: '<span>使用 Hexo + Fluid 架設於 GitHub Pages</span>'

@@ -1,0 +1,101 @@
+# ============================================================
+# Pages CMS 後台設定檔
+# 登入 https://app.pagescms.org/ 並選擇此倉庫後，就會出現中文表單後台
+# ============================================================
+media:
+  input: source/images
+  output: /images
+
+content:
+  - name: posts
+    label: 影片評論與文章
+    type: collection
+    path: source/_posts
+    filename: "{year}-{month}-{day}-{primary}.md"
+    view:
+      fields: [title, date, categories]
+      default:
+        sort: date
+        order: desc
+    fields:
+      - name: title
+        label: 文章標題
+        type: string
+        required: true
+      - name: date
+        label: 發布日期
+        type: date
+        options:
+          format: "yyyy-MM-dd HH:mm:ss"
+      - name: categories
+        label: 分類
+        type: string
+        list: true
+        default:
+          - 影片評論
+      - name: tags
+        label: 標籤
+        type: string
+        list: true
+      - name: index_img
+        label: 首頁封面圖（選填）
+        type: image
+      - name: excerpt
+        label: 一句話短評／首頁摘要（選填）
+        type: text
+      - name: body
+        label: 文章內文（貼上 YouTube 嵌入碼或 {% youtube 影片ID %} 即可顯示影片）
+        type: rich-text
+
+  - name: tools
+    label: 互動工具清單頁
+    type: file
+    path: source/tools/index.md
+    fields:
+      - name: title
+        label: 頁面標題
+        type: string
+      - name: layout
+        label: 版型（請維持 page）
+        type: string
+        default: page
+      - name: body
+        label: 頁面內容
+        type: rich-text
+
+  - name: about
+    label: 關於本站
+    type: file
+    path: source/about/index.md
+    fields:
+      - name: title
+        label: 頁面標題
+        type: string
+      - name: layout
+        label: 版型（請維持 about）
+        type: string
+        default: about
+      - name: body
+        label: 自我介紹內容
+        type: rich-text
+
+  - name: site_config
+    label: 網站基本設定
+    type: file
+    path: _config.yml
+    fields:
+      - name: title
+        label: 網站名稱
+        type: string
+      - name: subtitle
+        label: 副標題
+        type: string
+      - name: description
+        label: 網站簡介
+        type: text
+      - name: author
+        label: 作者名稱
+        type: string
+      - name: url
+        label: 網站網址（https://你的帳號.github.io）
+        type: string
