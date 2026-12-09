@@ -22,6 +22,9 @@ content:
         label: 文章標題
         type: string
         required: true
+      - name: youtube
+        label: YouTube 影片網址（直接貼網址，影片會以大尺寸顯示在文章最上方）
+        type: string
       - name: date
         label: 發布日期
         type: date
@@ -44,7 +47,7 @@ content:
         label: 一句話短評／首頁摘要（選填）
         type: text
       - name: body
-        label: 文章內文（貼上 YouTube 嵌入碼或 {% youtube 影片ID %} 即可顯示影片）
+        label: 文章內文（想在文中再放影片：單獨一行貼上 YouTube 網址即可）
         type: rich-text
 
   - name: tools

@@ -1,29 +1,32 @@
 ---
 title: 第一篇示範：如何用這個網站寫 YouTube 影片評論
 date: 2026-12-09 12:00:00
+youtube: https://www.youtube.com/watch?v=dQw4w9WgXcQ
 categories:
   - 影片評論
 tags:
   - 示範文章
   - YouTube
-excerpt: 這是一篇開站示範文，展示嵌入 YouTube 影片、時間軸跳轉連結與提示框的效果；你可以直接在 Pages CMS 後台修改或刪除。
+excerpt: 這是一篇開站示範文，展示貼上 YouTube 網址就自動放大影片、時間軸跳轉連結與提示框的效果；你可以直接在 Pages CMS 後台修改或刪除。
 ---
 
 歡迎來到你的新部落格！這篇文章示範了**影片評論**最常用的三種排版元素，之後你在 Pages CMS 後台發文時都可以直接套用。
 
-## 1. 嵌入 YouTube 影片
+## 1. 放 YouTube 影片：貼網址就好
 
-只要在內文貼上以下這行（把 `dQw4w9WgXcQ` 換成任何 YouTube 網址 `v=` 後面的那串代碼），就會自動變成可播放的影片視窗：
+最上面那支大影片，只是在後台「**YouTube 影片網址**」欄位貼上網址而已，不用找影片 ID、也不用嵌入碼。
 
-```markdown
-{% youtube 影片ID %}
+如果想在文章中間再放第二支影片，只要在內文**單獨一行**貼上 YouTube 網址，例如：
+
+```
+https://youtu.be/dQw4w9WgXcQ
 ```
 
-實際效果：
+就會變成這樣：
 
-{% youtube dQw4w9WgXcQ %}
+https://youtu.be/dQw4w9WgXcQ
 
-或是直接到 YouTube 影片下方點「分享 → 嵌入」，把整段 `<iframe>...</iframe>` 貼進文章裡也能正常顯示。
+（一般網址、`youtu.be` 短網址、Shorts 網址都可以；網址後面帶 `?t=90` 的話，影片會從第 90 秒開始播。）
 
 ## 2. 用色塊框區分「原片摘要」與「你的觀點」
 
@@ -39,8 +42,8 @@ excerpt: 這是一篇開站示範文，展示嵌入 YouTube 影片、時間軸�
 
 寫評論提到特定秒數時，可以用標準 YouTube 時間連結（`?t=秒數`），讀者點一下就能直接跳到影片那一秒：
 
-- `[01:30](https://youtu.be/影片ID?t=90)`：講者提出第一個論點
-- `[04:15](https://youtu.be/影片ID?t=255)`：這裡有個值得討論的細節
+- [01:30](https://youtu.be/dQw4w9WgXcQ?t=90)：講者提出第一個論點
+- [04:15](https://youtu.be/dQw4w9WgXcQ?t=255)：這裡有個值得討論的細節
 
 ---
 
